@@ -1,2 +1,2 @@
 # AquaSense_Project
-IOT project description
+Smart IOT water tank system
